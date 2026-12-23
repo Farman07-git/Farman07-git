@@ -25,3 +25,32 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
 </p>
+
+
+🚀 Featured Projects
+
+Here are some of my projects that showcase my programming journey and practical learning.
+
+🐍 Python Projects
+
+- "Bank Balance Tracker" (https://github.com/Farman07-git/bank-balance-tracker)
+  A Python-based banking application built using Object-Oriented Programming concepts to manage deposits, withdrawals, and account balance.
+
+- "Python OOP Exercises" (https://github.com/Farman07-git/Python-OOPS-Exercise)
+  A collection of beginner-friendly exercises covering Object-Oriented Programming concepts such as classes, objects, constructors, and methods.
+
+- "Snake Water Gun Game" (https://github.com/Farman07-git/SWG-game)
+  A simple Python-based game demonstrating conditional statements, random module usage, and game logic.
+
+- "The Perfect Guess" (https://github.com/Farman07-git/THE-PERFECT-GUESS)
+  A command-line number guessing game developed using Python, conditional statements, loops, and the random module.
+
+📊 Data Analysis
+
+- "NumPy Exercises" (https://github.com/Farman07-git/NumPY-Exercises)
+  A collection of Python practice programs focused on learning and implementing NumPy concepts.
+
+💻 Other Projects
+
+- "Calculator" (https://github.com/Farman07-git/CALCULATOR)
+  A simple Python calculator developed using Object-Oriented Programming concepts.
