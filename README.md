@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there 👋  I'm Farman
 
-<!--
-**Farman07-git/Farman07-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student | 🤖 Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+- 💻 Currently learning Python, C and Data Structures & Algorithms.
+ 
+- 📊 Exploring Data Analysis using Pandas and NumPy.
+  
+- 🌱 Interested in Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Building projects and improving my programming skills.
+
+- 🎯 Working towards becoming an AI/ML Engineer.
